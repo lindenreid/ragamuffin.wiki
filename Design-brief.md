@@ -4,7 +4,7 @@ Ragamuffin is inspired chiefly by Amnesia: The Dark Descent, Mark of the Ninja a
 
 The child’s country has been consumed by the Rot, a gruesome plague. The upper class have transferred their consciousness into suits of armor to preserve themselves. However, this form too has limitations: to sustain it, they must consume the magic inside living beings, leaving their victims all but dead. 
 
-The player is the son/daughter of a tradesman. Low on food and supplies, the family & a small number of others hiding in their home send the smallest, quickest, and least noticeable to scavenge throughout the declining city. The player character must infiltrate the mansions, castles, & palaces of the wealthy and make it out with whatever they can manage.
+The player is the son/daughter of a tradesman. Planning an escape and expedition from the city, the family & a small number of others hiding in their home send the smallest, quickest, and least noticeable to scavenge throughout the declining city. The player character must infiltrate the mansions, castles, & palaces of the wealthy and make it out with the supplies they have been sent to retrieve.
 
 --
 
