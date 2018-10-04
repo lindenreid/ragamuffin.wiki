@@ -4,14 +4,14 @@
 
 
 
- Rope   
+ > Rope   
  Iron chain   
  Wooden ladder      
  Blocks (vines on the side of a block, etc)   
 - **Doors**
 
 
- Wooden manor door   
+ > Wooden manor door   
  Sewer grate   
  Sewer door   
  Manor window   
@@ -19,19 +19,19 @@
 - **Pushable elements**
 
 
- Crate   
+ > Crate   
  Rolling library ladder   
  Small bookcase   
 
 - **Elements that affect change to other terrain when interacted with**
 
 
- Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
+ > Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
 
 - **Elements that shed light**
 
 
- Street lantern   
+ > Street lantern   
  Wall sconce w/ torch   
  Candle on table & etc   
  Chandelier    
@@ -40,7 +40,7 @@
 - **Hazards**
 
 
- Liquid (Ragamuffin cannot swim)   
+ > Liquid (Ragamuffin cannot swim)   
  Spiked barricades    
  Spike pit trap   
  Crushing trap   
@@ -55,5 +55,5 @@
 - **Objects to be picked up**
 
 
-Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)   
-Objects that display an image on screen when picked up
+ > Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)   
+ > Objects that display an image on screen when picked up
