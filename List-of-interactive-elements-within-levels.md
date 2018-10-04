@@ -1,6 +1,6 @@
 **Terrain:**
 
-- **Climbing objects**
+- **Climbing elements**
 
 
 
@@ -16,19 +16,19 @@
  Sewer door   
  Manor window   
 
-- **Dynamic elements that move when the player pushes them**
+- **Pushable elements**
 
 
  Crate   
  Rolling library ladder   
  Small bookcase   
 
-- **Objects that affect change to other terrain when interacted with**
+- **Elements that affect change to other terrain when interacted with**
 
 
  Secret passage button   
 
-- **Objects that shed light**
+- **Elements that shed light**
 
 
  Street lantern   
