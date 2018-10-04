@@ -3,6 +3,8 @@
 - Climbing objects
 
 
+
+***
 thin (rope, iron chain, wooden ladder)   
 thick (vines on the side of a block, etc)
 - Doors
@@ -29,7 +31,7 @@ Liquid (Ragamuffin cannot swim), spiked barricades, spike pit trap, crushing tra
 
 **Objects:**
 
--Objects to be picked up
+- Objects to be picked up
 
 
 Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)   
