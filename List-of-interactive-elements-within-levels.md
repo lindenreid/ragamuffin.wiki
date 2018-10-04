@@ -4,12 +4,14 @@
 
 
 
-thin (rope, iron chain, wooden ladder)   
-thick (vines on the side of a block, etc)
+ Rope   
+ Iron chain   
+ Wooden ladder      
+ Blocks (vines on the side of a block, etc)   
 - **Doors**
 
 
-Wooden manor door   
+ Wooden manor door   
  Sewer grate   
  Sewer door   
  Manor window   
