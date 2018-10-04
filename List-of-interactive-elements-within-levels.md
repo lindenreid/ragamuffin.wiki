@@ -1,6 +1,6 @@
-**_Terrain:_**
+- **_Terrain:_**
 
-- **Climbing elements**
+**Climbing elements**
 
 
 
@@ -8,7 +8,8 @@
  Iron chain   
  Wooden ladder      
  Blocks (vines on the side of a block, etc)   
-- **Doors**
+
+**Doors**
 
 
  > Wooden manor door   
@@ -16,19 +17,19 @@
  Sewer door   
  Manor window   
 
-- **Pushable elements**
+**Pushable elements**
 
 
  > Crate   
  Rolling library ladder   
  Small bookcase   
 
-- **Elements that affect change to other terrain when interacted with**
+**Elements that affect change to other terrain when interacted with**
 
 
  > Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
 
-- **Elements that shed light**
+**Elements that shed light**
 
 
  > Street lantern   
@@ -37,11 +38,11 @@
  Chandelier    
  Bonfire
 
-- **Hazards**
+**Hazards**
 
 
  > Liquid (Ragamuffin cannot swim)   
- Spiked barricades    
+ Spiked barricade    
  Spike pit trap   
  Crushing trap   
  Falling trap   
@@ -50,10 +51,16 @@
 
 ***
 
-**_Objects:_**
-
-- **Objects to be picked up**
+- **_Objects:_**
 
 
- > Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)   
- > Objects that display an image on screen when picked up
+**Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)**   
+
+
+**Objects that display an image on screen when picked up**
+
+
+**Objects used to affect terrain within levels**
+
+
+> Door key
