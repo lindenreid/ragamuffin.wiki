@@ -26,7 +26,7 @@
 - **Elements that affect change to other terrain when interacted with**
 
 
- Secret passage button   
+ Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
 
 - **Elements that shed light**
 
