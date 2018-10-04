@@ -3,7 +3,7 @@
 - Climbing objects
 
 
-thin (rope, iron chain, wooden ladder) 
+>> thin (rope, iron chain, wooden ladder) 
 
 
 thick (vines on the side of a block, etc)
