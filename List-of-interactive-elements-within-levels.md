@@ -4,6 +4,8 @@ Terrain:
 
 
 thin (rope, iron chain, wooden ladder) 
+
+
 thick (vines on the side of a block, etc)
 - Doors
 
