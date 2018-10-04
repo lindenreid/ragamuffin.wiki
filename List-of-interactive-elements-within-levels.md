@@ -57,7 +57,13 @@
 **Objects that display text & a gradient on screen when picked up (see “text framed over a gradient” in art refs folder)**   
 
 
+> Notes, letters, etc.
+
+
 **Objects that display an image on screen when picked up**
+
+
+> Notes, letters, etc.
 
 
 **Objects used to affect terrain within levels**
