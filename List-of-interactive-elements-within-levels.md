@@ -1,4 +1,4 @@
-**Terrain:**
+**_Terrain:_**
 
 - **Climbing elements**
 
