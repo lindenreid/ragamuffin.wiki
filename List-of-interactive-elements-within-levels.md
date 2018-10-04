@@ -1,9 +1,13 @@
 Terrain:
 
 - Climbing objects
+
+
 thin (rope, iron chain, wooden ladder) 
 thick (vines on the side of a block, etc)
 - Doors
+
+
 Wooden manor door, sewer grate, sewer door, manor window
 - Dynamic elements that move when the player pushes them
 Crate, rolling library ladder, small bookcase
