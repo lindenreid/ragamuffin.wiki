@@ -9,23 +9,40 @@ thick (vines on the side of a block, etc)
 - **Doors**
 
 
-Wooden manor door, sewer grate, sewer door, manor window
+Wooden manor door   
+ Sewer grate   
+ Sewer door   
+ Manor window   
+
 - **Dynamic elements that move when the player pushes them**
 
 
-Crate, rolling library ladder, small bookcase
+ Crate   
+ Rolling library ladder   
+ Small bookcase   
+
 - **Objects that affect change to other terrain when interacted with**
 
 
-Secret passage button
+ Secret passage button   
+
 - **Objects that shed light**
 
 
-Street lantern, wall sconce w/ torch, candle on table & etc, chandelier, bonfire
+ Street lantern   
+ Wall sconce w/ torch   
+ Candle on table & etc   
+ Chandelier    
+ Bonfire
+
 - **Hazards**
 
 
-Liquid (Ragamuffin cannot swim), spiked barricades, spike pit trap, crushing trap, falling trap
+ Liquid (Ragamuffin cannot swim)   
+ Spiked barricades    
+ Spike pit trap   
+ Crushing trap   
+ Falling trap   
 
 
 
