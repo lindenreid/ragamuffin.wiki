@@ -50,7 +50,7 @@
 
 ***
 
-**Objects:**
+**_Objects:_**
 
 - **Objects to be picked up**
 
