@@ -1,4 +1,4 @@
-Dusty Ragamuffin is a 2d sidescrolling stealth/platforming game in low resolution pixel art about a child in a medieval dystopia. 
+**Dusty Ragamuffin** is a 2d sidescrolling stealth/platforming game in low resolution pixel art about a child in a medieval dystopia. 
 
 The child’s country has been consumed by the Rot, a gruesome plague. The upper class have transferred their consciousness into suits of armor to preserve themselves. However, this form too has limitations: to sustain it, they must consume the magic inside living beings, leaving their victims all but dead. 
 
