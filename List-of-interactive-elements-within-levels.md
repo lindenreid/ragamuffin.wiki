@@ -4,7 +4,6 @@
 
 
 
-***
 thin (rope, iron chain, wooden ladder)   
 thick (vines on the side of a block, etc)
 - Doors
@@ -28,6 +27,9 @@ Street lantern, wall sconce w/ torch, candle on table & etc, chandelier, bonfire
 
 Liquid (Ragamuffin cannot swim), spiked barricades, spike pit trap, crushing trap, falling trap
 
+
+
+***
 
 **Objects:**
 
