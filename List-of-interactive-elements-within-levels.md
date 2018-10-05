@@ -70,3 +70,9 @@
 
 
 > Door key
+
+
+**Objects to be collected to fulfill a quota**
+
+
+> Rack of swords, plaque-mounted sword, large crossbow, firearm
