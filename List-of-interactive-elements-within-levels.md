@@ -15,7 +15,7 @@
 **Doors**
 
 
- > Wooden manor door* 
+ > Wooden manor door*   
  Stone secret passage door*  
  Sewer grate*   
  Sewer door*   
