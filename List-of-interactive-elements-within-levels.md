@@ -41,6 +41,7 @@
  Wall sconce w/ torch*   
  Candle on table & etc*   
  Chandelier*    
+ Fireplace*
  Bonfire
 
 **Hazards**
