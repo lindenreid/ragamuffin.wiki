@@ -50,8 +50,7 @@
 
  > Open doorway   
  Curtain   
- Table   
- Cabinet   
+ Table     
  Wardrobe   
  Rooftop chimney   
  
