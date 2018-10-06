@@ -1,3 +1,6 @@
+(Elements marked with a * have an on/off state.)
+
+
 - **_Terrain:_**
 
 **Climbing elements**
@@ -12,10 +15,11 @@
 **Doors**
 
 
- > Wooden manor door   
- Sewer grate   
- Sewer door   
- Manor window   
+ > Wooden manor door* 
+ Stone secret passage door*  
+ Sewer grate*   
+ Sewer door*   
+ Manor window*   
 
 **Pushable elements**
 
@@ -28,14 +32,15 @@
 
 
  > Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
+ Lever
 
 **Elements that shed light**
 
 
- > Street lantern   
- Wall sconce w/ torch   
- Candle on table & etc   
- Chandelier    
+ > Street lantern*   
+ Wall sconce w/ torch*   
+ Candle on table & etc*   
+ Chandelier*    
  Bonfire
 
 **Hazards**
