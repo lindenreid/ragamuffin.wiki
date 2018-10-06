@@ -42,16 +42,28 @@
  Candle on table & etc*   
  Chandelier*    
  Fireplace*    
- Bonfire
+ Bonfire   
+
+
+**Elements that can be used to hide**   
+
+
+ > Open doorway   
+ Curtain   
+ Table   
+ Cabinet   
+ Wardrobe   
+ Rooftop chimney   
+ 
 
 **Hazards**
 
 
  > Liquid (Ragamuffin cannot swim)   
  Spiked barricade    
- Spike pit trap   
- Crushing trap   
- Falling trap   
+ Spiked pit trap, sewer   
+ Crude crushing trap, sewer   
+ Falling trap, manor   
 
 
 
