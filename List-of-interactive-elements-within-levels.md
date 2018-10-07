@@ -15,6 +15,9 @@
 **Doors**
 
 
+Closed state / open state, be able to switch states by direct interaction or through another object like a lever. If possible, the player may "peek" through doors, opening them slightly though risking detection.
+
+
  > Wooden manor door*   
  Stone secret passage door*  
  Sewer grate*   
