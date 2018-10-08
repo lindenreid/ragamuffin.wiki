@@ -31,7 +31,7 @@ Blocks/elements that can be moved by the player through direct interaction. Do n
  - Rolling library ladder (w/o collision)
 
 
-## Elements that affect change to other terrain when interacted with   
+## Elements that affect change to other elements when interacted with   
 
 
 Linked to other objects in the level, e.g. doors, lights or secret passages.
