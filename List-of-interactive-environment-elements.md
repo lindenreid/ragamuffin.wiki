@@ -19,6 +19,9 @@ Closed state / open state, be able to switch states by direct interaction or thr
 ## Pushable elements   
 
 
+Blocks/elements that can be moved by the player through direct interaction.
+
+
  - Crate (w/ collision)     
  - Small bookcase (w/ collision)  
  - Rolling library ladder (w/o collision)
