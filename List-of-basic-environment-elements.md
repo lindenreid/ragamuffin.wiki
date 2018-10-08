@@ -1,6 +1,8 @@
 # Basic elements   
  
 
+Elements listed on this page do not have an on/off state.
+
 
 ##  Terrain w/ collision    
 
