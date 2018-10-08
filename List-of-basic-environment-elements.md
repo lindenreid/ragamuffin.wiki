@@ -1,18 +1,19 @@
 # Basic elements   
  
 
+Environments come in four flavors: Outdoor, Sewer, Manor, and Castle.
 Elements listed on this page do not have an on/off state.
 
 
 ##  Terrain w/ collision    
 
 
- - **Flat ground (-)**: Cobblestone, Mud, Sewer cobblestone, Wood flooring, Shingled flat roof, Stone dungeon roof       
+ - **Flat ground (-)**: Cobblestone, Mud, Wood flooring, Shingled flat roof, Indoor stone, Stone castle roof       
  - **Flat ground (-), two-way passable**: Stone platform, Wood platform, Background house roof   
- - **Slanted ground (/)**: Cobblestone ramp, Sewer ramp, Wood ramp, Shingled roof    
- - **Slanted stairs (/), two-way passable**: Stone steps, Sewer steps, Wooden stairs   
- - **Flat wall (|)**: Stone wall, Sewer wall, Manor wall     
- - **Diagonal wall/ceiling (/)**: Stone ceiling, Sewer ceiling, Manor ceiling   
+ - **Slanted ground (/)**: Cobblestone ramp, Wood ramp, Shingled roof    
+ - **Slanted stairs (/), two-way passable**: Stone steps, Wooden stairs   
+ - **Flat wall (|)**: Stone wall, Manor wall     
+ - **Diagonal wall/ceiling (/)**: Stone ceiling, Manor ceiling   
  - **Climbable wall, one-sided (|)**: Stone wall with vines, Manor wall with vines   
  - **Narrow crawlspace (=); horizontal, vertical & corner.** Vertical crawlspace should allow climbing movement. Stone crawlspace, Wood-and-plaster crawlspace   
 
