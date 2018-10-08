@@ -1,3 +1,5 @@
+Sorting Layer: Default
+For regular game sprites.
 * 0: Background
 * 1: Middleground
 * 2-3: Decorations (like houses, barrels, walls)
