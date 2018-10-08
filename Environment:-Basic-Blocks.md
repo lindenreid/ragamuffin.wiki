@@ -24,17 +24,17 @@ Elements listed on this page do not have an on/off state.
 ## Terrain without collision   
 
 
- - **Climbing background block**: Ladder, Rope, Iron chain  
- - **Hiding background block**: Open doorway, Curtain, Table, Wardrobe, Rooftop chimney    
+ - **Background climbing element**: Ladder, Rope, Iron chain  
+ - **Background hiding element**: Open doorway, Curtain, Table, Wardrobe, Rooftop chimney    
 
 
 ## Hazards w/ collision   
 
 
- - **Hazard block which harms & pushes player away slightly when collided**: Spiked wooden barricade    
- - **Hazard block which kills player instantly when collided**: Vertical spike trap   
+ - **Hazard which harms & pushes player away slightly when collided**: Spiked wooden barricade    
+ - **Hazard which kills player instantly when collided**: Vertical spike trap   
 
 
 ## Hazards without collision   
 
- - **Liquid hazard block**: Murky water
+ - **Liquid hazard**: Murky water
