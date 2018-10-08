@@ -15,9 +15,10 @@ Elements listed on this page do not have an on/off state.
  - **Slanted ground (/)**: Cobblestone ramp, Wood ramp, Shingled roof    
  - **Slanted stairs (/), two-way passable**: Stone steps, Wooden stairs   
  - **Flat wall (|)**: Stone wall, Manor wall     
+ - **Flat wall w/ opening**: Small opening allows vision. Castle arrow slit, Cracked manor wall
  - **Diagonal wall/ceiling (/)**: Stone ceiling, Manor ceiling   
  - **Climbable wall, one-sided (|)**: Stone wall with vines, Manor wall with vines   
- - **Narrow crawlspace (=); horizontal, vertical & corner.** Vertical crawlspace should allow climbing movement. Stone crawlspace, Wood-and-plaster crawlspace   
+ - **Narrow crawlspace (=); horizontal, vertical & corner.** Crawlspace walls should be able to be cracked, allowing vision through small holes. Vertical crawlspace should allow climbing movement. Stone crawlspace, Wood-and-plaster crawlspace   
 
 
 ## Terrain without collision   
