@@ -1,3 +1,5 @@
+Elements listed on this page have on/off states unless otherwise noted.
+
 
 
 # Interactive elements   
@@ -19,7 +21,7 @@ Closed state / open state, be able to switch states by direct interaction or thr
 ## Pushable elements   
 
 
-Blocks/elements that can be moved by the player through direct interaction.
+Blocks/elements that can be moved by the player through direct interaction. Do not have on/off states.
 
 
  - Crate (w/ collision)     
@@ -30,7 +32,7 @@ Blocks/elements that can be moved by the player through direct interaction.
 ## Elements that affect change to other terrain when interacted with   
 
 
-Linked to other objects in the level, e.g. doors or secret passages.
+Linked to other objects in the level, e.g. doors, lights or secret passages.
 
 
  - Secret passage button (ex. a small button is pressed and a bookcase moves out of the way)   
@@ -40,11 +42,15 @@ Linked to other objects in the level, e.g. doors or secret passages.
 ## Elements that shed light   
 
 
-All objects except street lantern shed light in a radius; width varies by object. Street lantern sheds light in a 90 degree down-facing arc.
+All objects except street lantern shed light in a radius; width varies by object. Street lantern sheds light in a 90 degree down-facing arc. When player is standing in light any enemy onscreen with vision on the player will detect them. 
 
 
- - Street lantern, bright light   
- - Wall sconce w/ torch, medium light   
+All lights except bonfire have an on/off state. The player may extinguish sconces, candles, chandeliers & fireplaces w/ magic.
+
+
+ - Enclosed street lantern, bright light   
+ - Wall sconce w/ torch, medium light
+ - Enclosed wall sconce, medium light   
  - Candle, on table & etc, dim light  
  - Chandelier, radiant light    
  - Fireplace, medium light    
