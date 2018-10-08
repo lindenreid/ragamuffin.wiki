@@ -13,6 +13,7 @@ Closed state / open state, be able to switch states by direct interaction or thr
 
 
  - Wooden manor door   
+ - Wooden castle door
  - Stone secret passage door  
  - Sewer grate   
  - Sewer door   
