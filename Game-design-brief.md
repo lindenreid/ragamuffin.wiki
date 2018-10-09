@@ -1,6 +1,6 @@
 **Dusty Ragamuffin** is a 2d sidescrolling stealth/platforming game in low resolution pixel art about a child in a medieval dystopia. 
 
-Ragamuffin is inspired chiefly by Amnesia: The Dark Descent, Mark of the Ninja and Dishonored.
+Ragamuffin is inspired chiefly by Amnesia: The Dark Descent, Thief, Mark of the Ninja and Dishonored.
 
 The child’s country has been consumed by the Rot, a gruesome plague. The upper class have transferred their consciousness into suits of armor to preserve themselves. However, this form too has limitations: to sustain it, they must consume the magic inside living beings, leaving their victims all but dead. 
 
