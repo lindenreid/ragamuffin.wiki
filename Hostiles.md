@@ -17,7 +17,7 @@ Guards' cone of vision is divided into three sections: _long distance_, _middle 
 
  If the player is
  1) Within _middle distance_ of the guard's line of sight, or 
- 2) If the player is within _long distance_ of the guard's line of sight and is illuminated by light, or 
+ 2) Within _long distance_ of the guard's line of sight and is illuminated by light, or 
  3) If the guard is within the radius of a sound not caused by another hostile,    
 
 
