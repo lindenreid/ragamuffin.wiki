@@ -10,9 +10,9 @@ Elements listed on this page do not have an on/off state.
 ##  Terrain w/ collision    
 
 
- - **Flat ground (-)**: Cobblestone, Mud, Wood flooring, Shingled flat roof, Indoor stone, Stone castle roof       
+ - **Flat ground (-)**: Cobblestone, Mud, Wood flooring, Wood flooring w/ carpet, Shingled flat roof, Indoor stone, Stone castle roof       
  - **Flat ground (-), two-way passable**: Stone platform, Wood platform, Background house roof   
- - **Slanted ground (/)**: Cobblestone ramp, Wood ramp, Shingled roof    
+ - **Slanted ground (/)**: Cobblestone ramp, Wood ramp, Wood ramp w/ carpet, Shingled roof    
  - **Slanted stairs (/), two-way passable**: Stone steps, Wooden stairs   
  - **Flat wall (|)**: Stone wall, Manor wall     
  - **Flat wall w/ opening**: Small opening allows vision. Castle arrow slit, Cracked manor wall
