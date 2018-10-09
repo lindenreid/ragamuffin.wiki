@@ -37,9 +37,10 @@ Blocks/elements that can be moved by the player through direct interaction. Do n
 Linked to other objects in the level, e.g. doors, lights or secret passages.
 
 
- - **Secret passage button** (ex. a small button is pressed and a bookcase moves out of the way)   
+ - **Secret passage button** (ex. a small button is pressed and a bookcase moves out of the way.)   
  - **Lever**
- - **Pressure plate** (depressed by player, guards, pushable elements)
+ - **Pressure plate** (depressed by player, guards, & pushable elements.)
+ - **Invisible trigger** (An invisible, no-collide block that triggers a change once the player walks into its space.)
 
 ## Elements that shed light   
 
@@ -65,8 +66,8 @@ All lights except bonfire have an on/off state. The player may extinguish sconce
 Similar to a pressure plate; if player is standing in a certain spot, then the trap will react.   
 
  
- - **Spiked pit trap, sewer**. Rubble collapses beneath player's feet   
- - **Crude crushing trap, sewer**. Rubble falls from the ceiling   
+ - **Spiked pit trap, sewer**. Rubble collapses beneath the player's feet.   
+ - **Crude crushing trap, sewer**. Rubble falls from the ceiling.   
  - **Falling trap, manor**. A rug-covered section of floor swings open.   
 
 
