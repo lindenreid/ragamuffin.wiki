@@ -24,6 +24,9 @@ Guards' cone of vision is divided into three sections: _long distance_, _middle 
  ... the guard will become **suspicious**.   
 
 
+***
+
+
 **Suspicious:** Suspicious guards make another check immediately after becoming suspicious:
 
 
