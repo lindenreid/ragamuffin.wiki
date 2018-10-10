@@ -25,7 +25,7 @@ Elements listed on this page do not have an on/off state.
 
 
  - **Background climbing element**: Ladder, Rope, Iron chain  
- - **Background hiding element**: Open doorway, Curtain, Table, Wardrobe, Rooftop chimney    
+ - **Background hiding element**: Open doorway, Curtain, Table, Wardrobe, Suit of armor, Rooftop chimney    
 
 
 ## Hazards w/ collision   
